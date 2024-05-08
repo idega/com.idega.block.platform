@@ -43,21 +43,19 @@
   </modules>
 
   <repositories>
-  	<repository>
-  		<id>central.maven.org</id>
-  		<name>Maven.org</name>
-  		<url>http://central.maven.org/maven2/</url>
-  		<releases>
-			<enabled>true</enabled>
-		</releases>
-		<snapshots>
-			<enabled>true</enabled>
-		</snapshots>
-  	</repository>
+    <repository>
+      <id>iw-code-pipeline-eu-west-1-private-3rd-party-iw-code-pipeline-eu-west-1-private-mvn-3rd-party</id>
+      <url>https://iw-code-pipeline-eu-west-1-private-3rd-party-987493770652.d.codeartifact.eu-west-1.amazonaws.com/maven/iw-code-pipeline-eu-west-1-private-mvn-3rd-party/</url>
+    </repository>
+    <repository>
+      <id>central</id>
+      <name>Central maven repo from MVNRepository</name>
+      <url>https://repo1.maven.org/maven2/</url>
+    </repository>
     <repository>
       <id>java.net2</id>
       <name>Sun Java Net Maven 2 Repository</name>
-      <url>http://download.java.net/maven/2/</url>
+      <url>https://download.java.net/maven/2/</url>
     </repository>
     <repository>
     	<id>Sonatype Sourceforge</id>
@@ -71,50 +69,30 @@
 		</snapshots>
     </repository>
     <repository>
-      <id>ibiblio</id>
-      <name>ibiblio repository</name>
-      <url>http://maven.ibiblio.org/maven2/</url>
-    </repository>
-    <repository>
       <id>jboss</id>
       <name>Jboss.com repository</name>
-      <url>http://repository.jboss.org/</url>
-    </repository>
-    <repository>
-      <id>spring</id>
-      <name>Spring snapshot and unreleased repository</name>
-      <url>https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo/</url>
+      <url>https://repository.jboss.org/</url>
     </repository>
     <repository>
       <id>people.apache.org</id>
       <name>apache.org Incubating Maven Repository</name>
-      <url>http://people.apache.org/repo/m2-incubating-repository/</url>
+      <url>https://people.apache.org/repo/m2-incubating-repository/</url>
     </repository>
     <repository>
       <id>jahia</id>
       <name>jahia maven2 repository</name>
-      <url>http://maven.jahia.org/maven2/</url>
+      <url>https://maven.jahia.org/maven2/</url>
     </repository>
     <repository>
       <id>sourceforge</id>
       <name>sourceforge repository</name>
-      <url>http://maven-plugins.sourceforge.net/repository</url>
+      <url>https://maven-plugins.sourceforge.net/repository</url>
     </repository>
     <repository>
         <id>WSO2</id>
-        <url>http://dist.wso2.org/maven2/</url>
+        <url>https://dist.wso2.org/maven2/</url>
  		<name>WSO2</name>
     </repository>
-    <repository>
-        <id>MVN Repository</id>
-        <url>http://mvnrepository.com/artifact/</url>
-        <releases>
-           <enabled>true</enabled>
-        </releases>
-        <snapshots>
-          <enabled>false</enabled>
-        </snapshots>
-     </repository>
      <repository>
         <id>Google Code</id>
         <url>https://oss.sonatype.org/content/groups/google/</url>
@@ -125,46 +103,11 @@
           <enabled>false</enabled>
         </snapshots>
      </repository>
-     <!-- <repository>
-      <id>modularity-releases</id>
-      <name>Modularity Releases Repository</name>
-      <url>http://m2.modularity.net.au/releases</url>
-      <releases>
-        <enabled>true</enabled>
-      </releases>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-    </repository> -->
-<!--     <repository>
-        <id>Kung_Futers</id>
-        <url>http://maven.kungfuters.org/content/groups/public/</url>
-        <releases>
-           <enabled>true</enabled>
-        </releases>
-        <snapshots>
-          <enabled>false</enabled>
-        </snapshots>
-     </repository> -->
      <repository>
-     	<id>IOS Software repository</id>
-      	<url>http://repository.idega.com/maven2</url>
-      	<releases>
-           <enabled>true</enabled>
-           <updatePolicy>always</updatePolicy>
-           <checksumPolicy>warn</checksumPolicy>
-        </releases>
-        <snapshots>
-          <enabled>true</enabled>
-          <checksumPolicy>fail</checksumPolicy>
-        </snapshots>
-        <layout>default</layout>
-     </repository>
-    <repository>
       <!-- Please consider setting up your own on-site repository proxy such as with Nexus and pointing the url element below at that instead -->
       <id>oss-sonatype-snapshots</id>
       <name>OSS Sonatype Snapshots Repository</name>
-	  <url>http://oss.sonatype.org/content/repositories/snapshots</url>
+      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
       <releases><enabled>false</enabled></releases>
       <snapshots><enabled>true</enabled></snapshots>
     </repository>
@@ -174,13 +117,13 @@
   	<pluginRepository>
       <id>maven2</id>
       <name>maven2 central plugin repository 2</name>
-      <url>http://repo2.maven.org/maven2/</url>
+      <url>https://repo2.maven.org/maven2/</url>
       <!--snapshotPolicy>daily</snapshotPolicy-->
     </pluginRepository>
     <pluginRepository>
       <id>idega1</id>
       <name>idega maven2 repository</name>
-      <url>http://repository.idega.com/maven2/</url>
+      <url>https://repository.idega.com/maven2/</url>
       <!--snapshotPolicy>daily</snapshotPolicy-->
     </pluginRepository>
  </pluginRepositories>
@@ -201,7 +144,7 @@
 
  <ciManagement>
     <system>hudson</system>
-    <url>http://build.idega.is/</url>
+    <url>https://build.idega.is/</url>
     <notifiers>
       <notifier>
         <type>mail</type>
@@ -394,6 +337,7 @@
 		<plugin>
 			<groupId>org.apache.maven.plugins</groupId>
 			<artifactId>maven-compiler-plugin</artifactId>
+			<version>3.12.1</version>
 			<configuration>
 				<source>1.8</source>
 				<target>1.8</target>
