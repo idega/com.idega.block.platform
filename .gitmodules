@@ -1,112 +1,140 @@
 [submodule "com.idega.block.process"]
 	path = com.idega.block.process
-	url = ../com.idega.block.process.git
+	url = ../com.idega.block.process.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.rss"]
 	path = com.idega.block.rss
-	url = ../com.idega.block.rss.git
+	url = ../com.idega.block.rss.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.navigation"]
 	path = com.idega.block.navigation
-	url = ../com.idega.block.navigation.git
+	url = ../com.idega.block.navigation.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.user"]
 	path = com.idega.user
-	url = ../com.idega.user.git
+	url = ../com.idega.user.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.workspace"]
 	path = com.idega.workspace
-	url = ../com.idega.workspace.git
+	url = ../com.idega.workspace.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.setup"]
 	path = com.idega.setup
-	url = ../com.idega.setup.git
+	url = ../com.idega.setup.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.entity"]
 	path = com.idega.block.entity
-	url = ../com.idega.block.entity.git
+	url = ../com.idega.block.entity.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.process.webservice"]
 	path = com.idega.block.process.webservice
-	url = ../com.idega.block.process.webservice.git
+	url = ../com.idega.block.process.webservice.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.graphics"]
 	path = com.idega.graphics
-	url = ../com.idega.graphics.git
+	url = ../com.idega.graphics.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.builder"]
 	path = com.idega.builder
-	url = ../com.idega.builder.git
+	url = ../com.idega.builder.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.dwr"]
 	path = com.idega.dwr
-	url = ../com.idega.dwr.git
+	url = ../com.idega.dwr.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.article"]
 	path = com.idega.block.article
-	url = ../com.idega.block.article.git
+	url = ../com.idega.block.article.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.developer"]
 	path = com.idega.developer
-	url = ../com.idega.developer.git
+	url = ../com.idega.developer.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.webface"]
 	path = com.idega.webface
-	url = ../com.idega.webface.git
+	url = ../com.idega.webface.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.web2.0"]
 	path = com.idega.block.web2.0
-	url = ../com.idega.block.web2.0.git
+	url = ../com.idega.block.web2.0.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "org.apache.myfaces"]
 	path = org.apache.myfaces
-	url = ../org.apache.myfaces.git
+	url = ../org.apache.myfaces.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.login"]
 	path = com.idega.block.login
-	url = ../com.idega.block.login.git
+	url = ../com.idega.block.login.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.content"]
 	path = com.idega.content
-	url = ../com.idega.content.git
+	url = ../com.idega.content.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.hibernate"]
 	path = com.idega.hibernate
-	url = ../com.idega.hibernate.git
+	url = ../com.idega.hibernate.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.media"]
 	path = com.idega.block.media
-	url = ../com.idega.block.media.git
+	url = ../com.idega.block.media.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.core"]
 	path = com.idega.core
-	url = ../com.idega.core.git
+	url = ../com.idega.core.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.springframework"]
 	path = com.idega.springframework
-	url = ../com.idega.springframework.git
+	url = ../com.idega.springframework.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.manager"]
 	path = com.idega.manager
-	url = ../com.idega.manager.git
+	url = ../com.idega.manager.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.faces"]
 	path = com.idega.faces
-	url = ../com.idega.faces.git
+	url = ../com.idega.faces.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.multidomain"]
 	path = com.idega.multidomain
-	url = ../com.idega.multidomain.git
+	url = ../com.idega.multidomain.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "org.apache.axis"]
 	path = org.apache.axis
-	url = ../org.apache.axis.git
+	url = ../org.apache.axis.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.block.image"]
 	path = com.idega.block.image
-	url = ../com.idega.block.image.git
+	url = ../com.idega.block.image.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
 [submodule "com.idega.jackrabbit"]
 	path = com.idega.jackrabbit
-	url = ../com.idega.jackrabbit.git
+	url = ../com.idega.jackrabbit.git 
+	branch = BRANCH_PLATFORM_5
 	ignore = all
