@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.idega.block.platform</groupId>
   <artifactId>com.idega.block.platform</artifactId>
-  <version>5.0.0-SNAPSHOT</version>
+  <version>27</version>
   <packaging>pom</packaging>
   <organization>
     <name>idega software</name>
@@ -15,12 +15,9 @@
   	<module>com.idega.block.login</module>
 	<module>com.idega.core</module>
 	<module>com.idega.springframework</module>
-	<module>org.apache.axis</module>
 	<module>org.apache.myfaces</module>
 	<module>com.idega.dwr</module>
 	<module>com.idega.block.process</module>
-	<module>com.idega.block.process.webservice</module>
-	<module>com.idega.block.rss</module>
 	<module>com.idega.block.web2.0</module>
 	<module>com.idega.manager</module>
 	<module>com.idega.multidomain</module>
@@ -243,10 +240,6 @@
         <targetPath>WEB-INF</targetPath>
       </resource>
       <resource>
-      	<directory>${basedir}/target/generated-sources/axis2/wsdl2code/resources</directory>
-      	<targetPath>WEB-INF</targetPath>
-      </resource>
-      <resource>
         <directory>${basedir}/jsp</directory>
         <targetPath>jsp</targetPath>
       </resource>
@@ -430,61 +423,43 @@
 	   	<dependency>
 	      <groupId>com.idega.block.platform</groupId>
 	  	  <artifactId>com.idega.core</artifactId>
-	      <version>5.0.0-SNAPSHOT</version>
+	      <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
 	  	  <artifactId>com.idega.block.login</artifactId>
-	  	  <version>5.0.0-SNAPSHOT</version>
+	  	  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.springframework</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.platform</groupId>
-  		  <artifactId>org.apache.axis</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>org.apache.myfaces</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.dwr</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.block.process</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.platform</groupId>
-  		  <artifactId>com.idega.block.process.webservice</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.platform</groupId>
-  		  <artifactId>com.idega.block.rss</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.block.web2.0</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	      <exclusions>
 	      	<exclusion>
@@ -496,13 +471,13 @@
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.manager</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.multidomain</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	      <exclusions>
 			<exclusion>
@@ -514,97 +489,97 @@
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.faces</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.webface</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   	      <artifactId>com.idega.workspace</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.setup</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.hibernate</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.graphics</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.content</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.builder</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.block.navigation</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.block.media</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.block.image</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.block.entity</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.block.article</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.user</artifactId>
-  		  <version>5.0.0-SNAPSHOT</version>
+  		  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.developer</artifactId>
-  	 	  <version>5.0.0-SNAPSHOT</version>
+  	 	  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 	    <dependency>
 	      <groupId>com.idega.block.platform</groupId>
   		  <artifactId>com.idega.jackrabbit</artifactId>
-  	 	  <version>5.0.0-SNAPSHOT</version>
+  	 	  <version>${project.version}</version>
 	      <type>jar</type>
 	    </dependency>
 
@@ -698,18 +673,6 @@
             <exclusion>
               <groupId>xerces</groupId>
               <artifactId>xmlParserAPIs</artifactId>
-            </exclusion>
-          </exclusions>
-        </dependency>
-        <dependency>
-          <groupId>org.jdom</groupId>
-          <artifactId>jdom2</artifactId>
-          <version>${org.jdom-jdom-version}</version>
-          <type>jar</type>
-          <exclusions>
-            <exclusion>
-              <groupId>xerces</groupId>
-              <artifactId>xercesImpl</artifactId>
             </exclusion>
           </exclusions>
         </dependency>
@@ -948,18 +911,6 @@
 				</exclusion>
 			</exclusions>
 		</dependency>
-        <!-- <dependency>
-          <groupId>org.directwebremoting</groupId>
-          <artifactId>dwr-noncla</artifactId>
-          <version>${dwr-dwr-noncla-version}</version>
-          <type>jar</type>
-          <exclusions>
-            <exclusion>
-              <groupId>xml-apis</groupId>
-              <artifactId>xml-apis</artifactId>
-            </exclusion>
-          </exclusions>
-        </dependency> -->
         <dependency>
           <groupId>commons-digester</groupId>
           <artifactId>commons-digester</artifactId>
@@ -973,9 +924,9 @@
           </exclusions>
         </dependency>
         <dependency>
-          <groupId>dom4j</groupId>
+          <groupId>org.dom4j</groupId>
           <artifactId>dom4j</artifactId>
-          <version>${dom4j-dom4j-version}</version>
+          <version>${org.dom4j-dom4j-version}</version>
           <type>jar</type>
           <exclusions>
             <exclusion>
@@ -1021,9 +972,9 @@
           </exclusions>
         </dependency>
         <dependency>
-            <groupId>org.beanshell</groupId>
+            <groupId>org.apache-extras.beanshell</groupId>
             <artifactId>bsh</artifactId>
-            <version>${org.beanshell-bsh-version}</version>
+            <version>${org.apache-extras.beanshell-bsh-version}</version>
             <type>jar</type>
         </dependency>
         <dependency>
@@ -1141,35 +1092,31 @@
 
     <!-- KEEP ALPHABETICAL ORDER PLS -->
     <antlr-antlr-version>2.7.6</antlr-antlr-version>
-    <axis-axis-version>1.4</axis-axis-version>
-    <axis-axis-jaxrpc-version>1.4</axis-axis-jaxrpc-version>
     <batik-batik-rasterizer-version>1.6</batik-batik-rasterizer-version>
-    <org.beanshell-bsh-version>2.0b4</org.beanshell-bsh-version>
-    <commons-beanutils-commons-beanutils-version>1.7.0</commons-beanutils-commons-beanutils-version>
-    <commons-codec-commons-codec-version>1.5</commons-codec-commons-codec-version>
-    <commons-collections-commons-collections-version>3.2</commons-collections-commons-collections-version>
+    <commons-beanutils-commons-beanutils-version>1.11.0</commons-beanutils-commons-beanutils-version>
+    <commons-codec-commons-codec-version>1.23.0</commons-codec-commons-codec-version>
+    <commons-collections-commons-collections-version>3.2.2</commons-collections-commons-collections-version>
     <commons-dbcp-commons-dbcp-version>1.4</commons-dbcp-commons-dbcp-version>
     <commons-digester-commons-digester-version>1.8.1</commons-digester-commons-digester-version>
-    <commons-fileupload-commons-fileupload-version>1.2.2</commons-fileupload-commons-fileupload-version>
-    <commons-httpclient-commons-httpclient-version>3.1</commons-httpclient-commons-httpclient-version>
-    <commons-jxpath-commons-jxpath-version>1.2-patched</commons-jxpath-commons-jxpath-version>
+    <commons-fileupload-commons-fileupload-version>1.6.0</commons-fileupload-commons-fileupload-version>
     <commons-logging-commons-logging-api-version>1.0.4</commons-logging-commons-logging-api-version>
     <commons-logging-commons-logging-version>1.1.1</commons-logging-commons-logging-version>
     <commons-pool-commons-pool-version>1.1</commons-pool-commons-pool-version>
     <commons-transaction-commons-transaction-version>1.2.idega-patched</commons-transaction-commons-transaction-version>
     <commons-validator-commons-validator-version>1.3.1</commons-validator-commons-validator-version>
-    <commons-io-commons-io-version>2.15.1</commons-io-commons-io-version>
+    <commons-io-commons-io-version>2.22.0</commons-io-commons-io-version>
     <com-google-code-gson-version>2.9.0</com-google-code-gson-version>
+    <com.fasterxml.jackson.core-jackson-version>2.23.0</com.fasterxml.jackson.core-jackson-version>
+    <com.google.guava-guava-version>33.8.0-jre</com.google.guava-guava-version>
     <com.sun.jersey-version>1.17</com.sun.jersey-version>
-    <com.thoughtworks.xstream-xstream-version>1.3</com.thoughtworks.xstream-xstream-version>
-    <dom4j-dom4j-version>1.6.1</dom4j-dom4j-version>
+    <com.thoughtworks.xstream-xstream-version>1.4.21</com.thoughtworks.xstream-xstream-version>
     <dwr-dwr-noncla-version>3.2.14</dwr-dwr-noncla-version>
     <dwr-dwr-version>3.2.14</dwr-dwr-version>
     <flyingsaucer-core-renderer-version>R8pre2</flyingsaucer-core-renderer-version>
     <flyingsaucer-minium-version>R8pre2</flyingsaucer-minium-version>
     <htmlcleaner-version>2.2</htmlcleaner-version>
     <itext-itext-xml-version>1.02</itext-itext-xml-version>
-	<itextpdf-itext-paulo-version>155</itextpdf-itext-paulo-version>
+		<itextpdf-itext-paulo-version>155</itextpdf-itext-paulo-version>
     <jasperreports-jasperreports-version>0.6.1</jasperreports-jasperreports-version>
     <javax.annotation-jsr250-api-version>1.0</javax.annotation-jsr250-api-version>
     <javax.el-javax.el-api-version>2.2</javax.el-javax.el-api-version>
@@ -1179,32 +1126,37 @@
     <javax.servlet.jsp-javax.servlet.jsp-api-version>2.2.1</javax.servlet.jsp-javax.servlet.jsp-api-version>
     <javax.ws.rs-version>1.1.1</javax.ws.rs-version>
     <jaxen-jaxen-version>1.1.4</jaxen-jaxen-version>
-    <jdom-jdom-version>1.0</jdom-jdom-version>
     <jug-jug-version>1.1.2</jug-jug-version>
     <junit-junit-version>4.8.1</junit-junit-version>
     <lucene-lucene-core-version>3.6.0</lucene-lucene-core-version>
     <maven-wagon-http-lightweight-version>1.0-alpha-3</maven-wagon-http-lightweight-version>
     <net.sf.ehcache-ehcache-version>2.8.2</net.sf.ehcache-ehcache-version>
     <net.sf.ehcache-ehcache-web-version>2.0.4</net.sf.ehcache-ehcache-web-version>
-    <org.apache.jackrabbit-version>2.8.0</org.apache.jackrabbit-version>
-    <org.apache.poi-poi-version>5.2.5</org.apache.poi-poi-version>
-    <org.apache.poi-poi-ooxml-version>5.2.5</org.apache.poi-poi-ooxml-version>
+    <org.apache.ant-ant-version>1.10.18</org.apache.ant-ant-version>
+    <org.apache.commons-commons-lang3-version>3.22.0</org.apache.commons-commons-lang3-version>
+    <org.apache-extras.beanshell-bsh-version>2.0b6</org.apache-extras.beanshell-bsh-version>
+    <org.apache.jackrabbit-version>2.20.18</org.apache.jackrabbit-version>
+    <org.apache.poi-poi-version>5.5.1</org.apache.poi-poi-version>
+    <org.apache.poi-poi-ooxml-version>5.5.1</org.apache.poi-poi-ooxml-version>
+    <org.apache.tika-tika-core-version>2.9.4</org.apache.tika-tika-core-version>
     <org.apache.ws.commons.neethi-neethi-version>2.0</org.apache.ws.commons.neethi-neethi-version>
-    <org.apache.xmlbeans-xmlbeans-version>5.2.0</org.apache.xmlbeans-xmlbeans-version>
+    <org.apache.xmlbeans-xmlbeans-version>5.4.1</org.apache.xmlbeans-xmlbeans-version>
+    <org.codehaus.jettison-jettison-version>1.5.7</org.codehaus.jettison-jettison-version>
     <org.hibernate-hibernate-annotations-version>4.0.5.Final</org.hibernate-hibernate-annotations-version>
     <org.hibernate-hibernate-entitymanager-version>4.3.11.Final</org.hibernate-hibernate-entitymanager-version>
     <org.hibernate-hibernate-core-version>4.3.11.Final</org.hibernate-hibernate-core-version>
     <org.hibernate-hibernate-search-version>4.5.3.Final</org.hibernate-hibernate-search-version>
-	<org.hibernate-hibernate-ehcache-version>4.3.11.Final</org.hibernate-hibernate-ehcache-version>
-	<org.jdom-jdom-version>2.0.5</org.jdom-jdom-version>
-    <org.slf4j-slf4j-api-version>1.6.1</org.slf4j-slf4j-api-version>
-    <org.springframework.version>4.2.0.RELEASE</org.springframework.version>
+		<org.hibernate-hibernate-ehcache-version>4.3.11.Final</org.hibernate-hibernate-ehcache-version>
+		<org.jdom-jdom2-version>2.0.6.1</org.jdom-jdom2-version>
+		<org.dom4j-dom4j-version>2.1.4</org.dom4j-dom4j-version>
+    <org.slf4j-slf4j-api-version>2.0.20</org.slf4j-slf4j-api-version>
+    <org.springframework.version>4.3.30.RELEASE</org.springframework.version>
     <stax-stax-api-version>1.0.1</stax-stax-api-version>
     <ujac-ujac-version>0.9.25</ujac-ujac-version>
     <wss4j-wss4j-version>1.5.9</wss4j-wss4j-version>
-    <xerces-xercesImpl-version>2.9.1</xerces-xercesImpl-version>
+    <xerces-xercesImpl-version>2.12.2</xerces-xercesImpl-version>
     <xml-apis-xml-apis-version>1.3.04</xml-apis-xml-apis-version>
-    <xalan-version>2.7.2</xalan-version>
+    <xalan-version>2.7.3</xalan-version>
     <xmlbeans-xbean-version>1.0.3</xmlbeans-xbean-version>
     <xpp3-xpp3-version>1.1.3.3</xpp3-xpp3-version>
     <maven.javadoc.skip>true</maven.javadoc.skip>
