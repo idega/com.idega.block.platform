@@ -8,3 +8,4 @@ target
 .DS_Store
 .externalToolBuilders
 maven-eclipse.xml
+/com.idega.block.process.webservice/
