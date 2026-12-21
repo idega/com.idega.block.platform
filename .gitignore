@@ -9,3 +9,5 @@ target
 .externalToolBuilders
 maven-eclipse.xml
 /com.idega.block.process.webservice/
+/com.idega.block.rss/
+/org.apache.axis/

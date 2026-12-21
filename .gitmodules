@@ -2,10 +2,6 @@
 	path = com.idega.block.process
 	url = ../com.idega.block.process.git
 	ignore = all
-[submodule "com.idega.block.rss"]
-	path = com.idega.block.rss
-	url = ../com.idega.block.rss.git
-	ignore = all
 [submodule "com.idega.block.navigation"]
 	path = com.idega.block.navigation
 	url = ../com.idega.block.navigation.git
@@ -93,10 +89,6 @@
 [submodule "com.idega.multidomain"]
 	path = com.idega.multidomain
 	url = ../com.idega.multidomain.git
-	ignore = all
-[submodule "org.apache.axis"]
-	path = org.apache.axis
-	url = ../org.apache.axis.git
 	ignore = all
 [submodule "com.idega.block.image"]
 	path = com.idega.block.image
