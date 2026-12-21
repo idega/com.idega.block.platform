@@ -26,10 +26,6 @@
 	path = com.idega.block.entity
 	url = ../com.idega.block.entity.git
 	ignore = all
-[submodule "com.idega.block.process.webservice"]
-	path = com.idega.block.process.webservice
-	url = ../com.idega.block.process.webservice.git
-	ignore = all
 [submodule "com.idega.graphics"]
 	path = com.idega.graphics
 	url = ../com.idega.graphics.git
