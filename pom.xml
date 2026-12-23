@@ -1007,10 +1007,10 @@
           <type>jar</type>
       </dependency>
       <dependency>
-  			<groupId>com.google.http-client</groupId>
-  			<artifactId>google-http-client-jackson2</artifactId>
-  			<version>1.25.0</version>
-  		</dependency>
+			    <groupId>com.google.http-client</groupId>
+			    <artifactId>google-http-client-jackson2</artifactId>
+			    <version>2.2.1</version>
+			</dependency>
   		<dependency>
   			<groupId>com.google.apis</groupId>
   			<artifactId>google-api-services-oauth2</artifactId>
@@ -1043,10 +1043,10 @@
         <version>v1-rev_20200326-java</version>
       </dependency>
       <dependency>
-  			<groupId>com.google.apis</groupId>
-  			<artifactId>google-api-services-calendar</artifactId>
-  			<version>v3-rev411-1.25.0</version>
-  		</dependency>
+			    <groupId>com.google.apis</groupId>
+			    <artifactId>google-api-services-calendar</artifactId>
+			    <version>v3-rev20261207-2.9.4</version>
+			</dependency>
       <!-- https://mvnrepository.com/artifact/com.googlecode.jsontoken/jsontoken -->
         <dependency>
             <groupId>com.googlecode.jsontoken</groupId>
