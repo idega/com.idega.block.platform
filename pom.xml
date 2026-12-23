@@ -19,8 +19,6 @@
 	<module>com.idega.dwr</module>
 	<module>com.idega.block.process</module>
 	<module>com.idega.block.web2.0</module>
-	<module>com.idega.manager</module>
-	<module>com.idega.multidomain</module>
 	<module>com.idega.faces</module>
 	<module>com.idega.webface</module>
 	<module>com.idega.workspace</module>
@@ -463,24 +461,6 @@
 	      <type>jar</type>
 	      <exclusions>
 	      	<exclusion>
-			  <groupId>javax.servlet</groupId>
-		      <artifactId>servlet-api</artifactId>
-			</exclusion>
-	      </exclusions>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.platform</groupId>
-  		  <artifactId>com.idega.manager</artifactId>
-  		  <version>${project.version}</version>
-	      <type>jar</type>
-	    </dependency>
-	    <dependency>
-	      <groupId>com.idega.block.platform</groupId>
-  		  <artifactId>com.idega.multidomain</artifactId>
-  		  <version>${project.version}</version>
-	      <type>jar</type>
-	      <exclusions>
-			<exclusion>
 			  <groupId>javax.servlet</groupId>
 		      <artifactId>servlet-api</artifactId>
 			</exclusion>
