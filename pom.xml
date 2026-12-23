@@ -1094,7 +1094,7 @@
     <dwr-dwr-version>3.2.14</dwr-dwr-version>
     <flyingsaucer-core-renderer-version>R8pre2</flyingsaucer-core-renderer-version>
     <flyingsaucer-minium-version>R8pre2</flyingsaucer-minium-version>
-    <htmlcleaner-version>2.2</htmlcleaner-version>
+    <htmlcleaner-version>2.29</htmlcleaner-version>
     <itext-itext-xml-version>1.02</itext-itext-xml-version>
 		<itextpdf-itext-paulo-version>155</itextpdf-itext-paulo-version>
     <jasperreports-jasperreports-version>0.6.1</jasperreports-jasperreports-version>
